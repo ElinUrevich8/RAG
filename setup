@@ -1,0 +1,7 @@
+# Uninstall conflicting packages 
+python -m pip uninstall -qqy jupyterlab kfp
+
+# Install 
+python -m pip install -qU "google-genai==1.7.0" "chromadb==0.6.3" "IPython"
+
+python -m pip install google-api-core==2.28.1
